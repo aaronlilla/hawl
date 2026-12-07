@@ -1,0 +1,122 @@
+{
+  "_note": "Raw hook stdin from a real Claude Code 2.1.312 (haiku) session answering its own AskUserQuestion picker, 2026-11-07; paths and ids removed. Events in the order they fired.",
+  "events": [
+    {
+      "session_id": "real-session",
+      "prompt_id": "real-prompt",
+      "permission_mode": "auto",
+      "effort": {
+        "level": "medium"
+      },
+      "hook_event_name": "PreToolUse",
+      "tool_name": "AskUserQuestion",
+      "tool_input": {
+        "questions": [
+          {
+            "question": "Which color do you prefer, red or blue?",
+            "header": "Color",
+            "options": [
+              {
+                "label": "Red",
+                "description": "Choose red."
+              },
+              {
+                "label": "Blue",
+                "description": "Choose blue."
+              }
+            ],
+            "multiSelect": false
+          }
+        ]
+      },
+      "tool_use_id": "toolu_real"
+    },
+    {
+      "session_id": "real-session",
+      "prompt_id": "real-prompt",
+      "permission_mode": "auto",
+      "effort": {
+        "level": "medium"
+      },
+      "hook_event_name": "PermissionRequest",
+      "tool_name": "AskUserQuestion",
+      "tool_input": {
+        "questions": [
+          {
+            "question": "Which color do you prefer, red or blue?",
+            "header": "Color",
+            "options": [
+              {
+                "label": "Red",
+                "description": "Choose red."
+              },
+              {
+                "label": "Blue",
+                "description": "Choose blue."
+              }
+            ],
+            "multiSelect": false
+          }
+        ]
+      }
+    },
+    {
+      "session_id": "real-session",
+      "prompt_id": "real-prompt",
+      "permission_mode": "auto",
+      "effort": {
+        "level": "medium"
+      },
+      "hook_event_name": "PostToolUse",
+      "tool_name": "AskUserQuestion",
+      "tool_input": {
+        "questions": [
+          {
+            "question": "Which color do you prefer, red or blue?",
+            "header": "Color",
+            "options": [
+              {
+                "label": "Red",
+                "description": "Choose red."
+              },
+              {
+                "label": "Blue",
+                "description": "Choose blue."
+              }
+            ],
+            "multiSelect": false
+          }
+        ],
+        "answers": {
+          "Which color do you prefer, red or blue?": "Red"
+        },
+        "annotations": {}
+      },
+      "tool_response": {
+        "questions": [
+          {
+            "question": "Which color do you prefer, red or blue?",
+            "header": "Color",
+            "options": [
+              {
+                "label": "Red",
+                "description": "Choose red."
+              },
+              {
+                "label": "Blue",
+                "description": "Choose blue."
+              }
+            ],
+            "multiSelect": false
+          }
+        ],
+        "answers": {
+          "Which color do you prefer, red or blue?": "Red"
+        },
+        "annotations": {}
+      },
+      "tool_use_id": "toolu_real",
+      "duration_ms": 1
+    }
+  ]
+}
